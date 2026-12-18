@@ -1,0 +1,167 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+  margin: 0;
+  background-color: #f5f3ed;
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.8;
+}
+
+header {
+  background-color: #365d6c;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  background-color: #e1e8e9;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: #365d6c;
+  margin: 10px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+h2 {
+  color: #365d6c;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: #365d6c;
+}
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.book {
+  width: 100px;
+  height: 240px;
+  background-color: #849583;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+}
+
+.book-label {
+  background-color: white;
+  color: black;
+  position: absolute;
+  bottom: 15px;
+  left: 10px;
+  right: 10px;
+  padding: 5px;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+button {
+  background-color: #365d6c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #527e8e;
+}
+
+#categoryList p {
+  border-bottom: 1px solid #ddd;
+  margin: 0;
+  padding: 8px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 180px;
+  max-width: 90%;
+  border: 1px solid #aaa;
+}
+
+#result {
+  color: #365d6c;
+  font-weight: bold;
+}
+
+.book-order {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.book-order .book {
+  width: 75px;
+  height: 180px;
+}
+
+.direction {
+  color: #666;
+  font-weight: bold;
+}
+
+mark {
+  background-color: #fff0b5;
+}
+
+.tip {
+  background-color: #e1e8e9;
+  border-left: 4px solid #365d6c;
+  padding: 15px;
+  margin: 20px 0;
+}
+
+small {
+  color: #777;
+}
+
+footer {
+  background-color: #365d6c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

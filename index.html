@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+<header>
+  <h1>圖書館索書號指南</h1>
+  <p>認識書籍的地址，讓找書更簡單</p>
+</header>
+
+<nav>
+  <a href="#intro">索書號介紹</a>
+  <a href="#example">組成範例</a>
+  <a href="#category">圖書分類</a>
+  <a href="#search">分類查詢</a>
+  <a href="#guide">尋書步驟</a>
+</nav>
+
+<main>
+
+  <section id="intro">
+    <h2>一、什麼是索書號？</h2>
+    <p>
+      索書號就像書籍在圖書館中的地址，
+      通常位於書背下方的標籤上。
+      讀者可以透過索書號了解書籍的分類，
+      並找到書籍在書架上的位置。
+    </p>
+  </section>
+
+  <section id="example">
+    <h2>二、索書號的組成</h2>
+
+    <div class="example">
+
+      <div class="book">
+        <p>心理學入門</p>
+        <div class="book-label">
+          170<br>
+          1234<br>
+          2024<br>
+          c.2
+        </div>
+      </div>
+
+      <div>
+        <p><b>170－分類號</b><br>
+          代表書籍的主題分類，此例為心理學。</p>
+
+        <p><b>1234－作者號</b><br>
+          通常依作者姓名編製，用來區分相同分類的書籍。</p>
+
+        <p><b>2024－年代號</b><br>
+          此例代表書籍的出版年份。</p>
+
+        <p><b>c.2－複本號</b><br>
+          代表同種書籍的第二個複本。</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="category">
+    <h2>三、中文圖書十大分類</h2>
+    <p>點擊下方按鈕，查看各類別的細部分類。</p>
+
+    <div class="buttons">
+      <button onclick="showCategory(0)">000 總類</button>
+      <button onclick="showCategory(1)">100 哲學類</button>
+      <button onclick="showCategory(2)">200 宗教類</button>
+      <button onclick="showCategory(3)">300 科學類</button>
+      <button onclick="showCategory(4)">400 應用科學類</button>
+      <button onclick="showCategory(5)">500 社會科學類</button>
+      <button onclick="showCategory(6)">600 史地類</button>
+      <button onclick="showCategory(7)">700 世界史地類</button>
+      <button onclick="showCategory(8)">800 語言文學類</button>
+      <button onclick="showCategory(9)">900 藝術類</button>
+    </div>
+
+    <h3 id="categoryTitle"></h3>
+    <div id="categoryList"></div>
+  </section>
+
+  <section id="search">
+    <h2>四、分類號查詢</h2>
+    <p>輸入索書號中的分類號，查詢書籍所屬的類別。</p>
+
+    <input id="number" type="text"
+           placeholder="例如：080 或 857.7">
+
+    <button onclick="searchNumber()">查詢</button>
+
+    <p id="result"></p>
+
+  </section>
+
+  <section id="guide">
+    <h2>五、如何找到書籍？</h2>
+
+    <ol>
+      <li>進入圖書館館藏查詢系統。</li>
+      <li>輸入想找的書名或作者。</li>
+      <li>確認館藏地、借閱狀態及索書號。</li>
+      <li>依照分類號找到對應的書架。</li>
+      <li>由上往下依序比較索書號，找到書籍。</li>
+    </ol>
+
+    <h3>索書號排列方式</h3>
+
+    <p>
+      圖書館的書籍通常依照索書號由小到大排列。
+      比較索書號時，應由上往下逐項比較，
+      先比較分類號，若分類號相同，
+      則比較作者號；若作者號也相同，
+      再繼續比較年代號及複本號。
+    </p>
+
+    <h3>排列範例</h3>
+
+    <p class="direction">由小到大，由左往右排列 →</p>
+
+    <div class="book-order">
+
+      <div class="book" style="background-color:#849583">
+        <p>第一本</p>
+        <div class="book-label">
+          170<br>
+          1234<br>
+          <mark>2022</mark><br>
+          c.1
+        </div>
+      </div>
+
+      <div class="book" style="background-color:#bd9b77">
+        <p>第二本</p>
+        <div class="book-label">
+          170<br>
+          1234<br>
+          <mark>2024</mark><br>
+          c.1
+        </div>
+      </div>
+
+      <div class="book" style="background-color:#7895aa">
+        <p>第三本</p>
+        <div class="book-label">
+          170<br>
+          <mark>2356</mark><br>
+          2020<br>
+          c.1
+        </div>
+      </div>
+
+      <div class="book" style="background-color:#a99aaf">
+        <p>第四本</p>
+        <div class="book-label">
+          <mark>180</mark><br>
+          1123<br>
+          2021<br>
+          c.1
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      <b>第一本與第二本：</b><br>
+      分類號及作者號相同，因此比較年代號，
+      2022小於2024，所以第一本排在第二本前面。
+    </p>
+
+    <p>
+      <b>第二本與第三本：</b><br>
+      分類號相同，因此比較作者號，
+      1234小於2356，所以第二本排在第三本前面。
+    </p>
+
+    <p>
+      <b>第三本與第四本：</b><br>
+      分類號不同，170小於180，
+      所以第三本排在第四本前面，
+      不需要再比較下方的數字。
+    </p>
+
+    <div class="tip">
+      <b>尋書小口訣</b><br>
+      由左往右找書，由上往下比號；<br>
+      前項相同，再比下一項。
+    </div>
+
+    <small>
+      以上為教學範例，實際排架方式依各圖書館規定而異。
+    </small>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>圖書館索書號指南</p>
+  <p>分類資料參考：圖書館中文圖書分類法簡表</p>
+</footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
